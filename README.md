@@ -248,19 +248,16 @@ minpro1/
 ├── index.html          # Halaman utama, Vue app, markup semua section
 ├── style.css           # Variabel tema, komponen, animasi, responsif
 ├── README.md           # Dokumentasi proyek
+├── .gitignore
 ├── documentation/      # Screenshot setiap section
 │   ├── HOME - HIDDEN.png
 │   ├── HOME - REVEAL.png
 │   ├── ABOUT.png
 │   └── CERTIFICATES.png
-├── assets/
-│   ├── gua.png         # Foto hero
-│   ├── ikon/           # Ikon navigasi (homepage, About Me, Certificates, github)
-│   └── serti/          # Gambar sertifikat (gaya_balatro, gaya_dc, gaya_stardew)
-├── INSTRUKSI.md        # Instruksi asisten praktikum
-├── STRUKTUR.md         # Panduan struktur & konten
-├── STYLE.md            # Panduan visual tema
-└── CATATAN_WAJIB.md    # Dependency, aturan kode, batasan
+└── assets/
+    ├── gua.png         # Foto hero
+    ├── ikon/           # Ikon navigasi (homepage, About Me, Certificates, github)
+    └── serti/          # Gambar sertifikat (gaya_balatro, gaya_dc, gaya_stardew)
 ```
 
 </details>
